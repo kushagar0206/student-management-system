@@ -67,9 +67,20 @@ input {
 
 .form-btn button {
   background-color: red;
-  padding: 3px;
+  padding: 5px;
   border-radius: 5px;
-  border: 2px solid red;
+  border: none;
   margin: 5px;
   margin-bottom: 5px;
+  color: white;
+  font-weight: 550;
+}
+
+.form-btn button:hover {
+  cursor: pointer;
+}
+
+.form-btn button:active {
+  background-color: white;
+  color: black;
 }
